@@ -2,6 +2,8 @@
 
 ## Getting Started
 
+This API for uploading bills requires a minimum of two steps for completion, and the detailed documentation for these steps is outlined below.
+
 1. Authentication and Authorization
 
     **OAuth2 API** _v1.10.8_
@@ -24,7 +26,7 @@
     All parameters are required.
     The `client_id` and `client_secret` will be sent securely in a separate communication channel.
 
-    Sample cURL request:
+    Sample cURL request for _Staging_:
 
     ```bash
     curl -X POST \
@@ -81,7 +83,7 @@
 
     _Note:_ All parameters are required.
 
-    Sample cURL request:
+    Sample cURL request for _Staging_:
 
     ```bash
     curl -X POST \
