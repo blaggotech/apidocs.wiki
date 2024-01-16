@@ -1,4 +1,4 @@
-# Blaggo Upload Bills API Documentation
+# Upload Bills API Documentation
 
 ## Getting Started
 
