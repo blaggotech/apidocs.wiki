@@ -1,5 +1,7 @@
 # Upload Bills API Documentation
 
+![Interaction Diagram](https://github.com/blaggotech/apidocs/blob/main/assets/Blaggo%20Partner%20API%20Interaction.png)
+
 ## Getting Started
 
 This API for uploading bills requires a minimum of two steps for completion, and the detailed documentation for these steps is outlined below.
