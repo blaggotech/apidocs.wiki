@@ -103,7 +103,7 @@ This API for uploading bills requires a minimum of two steps for completion, and
     curl -X POST \
       -H "Content-Type: application/json" \
       -H "Authorization: Bearer ${JWT}" \
-      -d '[{"account_number": "AB123456","amount": 1500,"due_date": "25-04-2024","period": "04-2024"}, {"account_number": "AB123457","amount": 1700.78,"due_date": "26-04-2024","period": "04-2024"}, {"account_number": "AB123458","amount": 500.50,"due_date": "27-04-2024","period": "04-2024"}]' \
+      -d '[{"account_number": "AB123456","amount": 1500,"due_date": "25-05-2024","period": "05-2024"}, {"account_number": "AB123457","amount": 1700.78,"due_date": "26-05-2024","period": "05-2024"}, {"account_number": "AB123458","amount": 500.50,"due_date": "27-05-2024","period": "05-2024"}]' \
       https://utility-stage-e6jg27ou7a-as.a.run.app/bills
     ```
 
