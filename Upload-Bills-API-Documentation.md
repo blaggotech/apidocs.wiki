@@ -1,6 +1,6 @@
 # Upload Bills API Documentation
 
-![Interaction Diagram](https://github.com/blaggotech/apidocs/blob/main/assets/Blaggo%20Partner%20API%20Interaction.png)
+![Interaction Diagram](https://github.com/blaggotech/apidocs/blob/main/assets/Blaggo-Partner-API-Interaction.png)
 
 ## Getting Started
 
