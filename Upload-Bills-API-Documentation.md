@@ -87,8 +87,11 @@ This API for uploading bills requires a minimum of two steps for completion, and
 
     **Performance and Timeout Consideration:**
 
+    - **`500` items** - is the recommended total number of records in a single upload
+    - **`5` minutes** - is the API maximum timeout
+
     It is recommended to divide large volume of billing information into batches to avoid performance and timeout issues.
-    The recommended number is **`1,000`** records per batch.
+    It is highly recommended to handle this 5 minute timeout in your code.
     Check the example cURL request for your guidance on how to construct the upload request.
 
     **_Notes:_**
